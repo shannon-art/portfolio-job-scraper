@@ -78,7 +78,8 @@ def main():
     if not TOKEN and not DRY_RUN:
         sys.exit("Set AIRTABLE_TOKEN (or pass --dry-run).")
 
-    companies = list_all(COMPANIES_TABLE, ["Company Name", "Status", "ATS", "ATS Slug", "Website", "Industry"])
+    companies = list_all(COMPANIES_TABLE, ["Company Name", "Status", "ATS", "ATS Slug", "Website", "Industry",
+                                            "Website Jobs URL", "Website Link Pattern"])
     active = [c for c in companies if c["fields"].get("Status") == "Active"]
 
     existing = {}
@@ -89,21 +90,14 @@ def main():
 
     seen, fetched_ok, errors, creates, updates = set(), set(), [], [], []
 
-    for c in active:
-        f = c["fields"]
-        name, ats, slug = f.get("Company Name", "").strip(), f.get("ATS"), (f.get("ATS Slug") or "").strip()
-        fetch = FETCHERS.get(ats)
-        if not fetch or not slug:
-            continue
-        try:
-            jobs = fetch(slug)
-        except Exception as e:  # one broken feed shouldn't stop the run
-            errors.append(f"{name} ({ats}/{slug}): {e}")
-            continue
-        fetched_ok.add(c["id"])
-        print(f"{name}: {len(jobs)} jobs from {ats}")
-
+    def record(c, name, jobs, label):
+        sources = {j["source"] for j in jobs} or {label.lower()}
+        for src in sources:
+            fetched_ok.add((c["id"], src))
+        print(f"{name}: {len(jobs)} jobs from {label}")
         for j in jobs:
+            if j["source_job_id"] in seen:
+                continue
             seen.add(j["source_job_id"])
             fields = {
                 "Job Title": j["title"],
@@ -130,6 +124,42 @@ def main():
                 fields["First Seen"] = TODAY
                 creates.append({"fields": fields})
 
+    web_targets = []
+    for c in active:
+        f = c["fields"]
+        name, ats, slug = f.get("Company Name", "").strip(), f.get("ATS"), (f.get("ATS Slug") or "").strip()
+        page_url, pattern = f.get("Website Jobs URL"), (f.get("Website Link Pattern") or "").strip()
+        if page_url and pattern:
+            web_targets.append((c["id"], "links", page_url, pattern))
+        if ats == "Scalis" and slug:
+            web_targets.append((c["id"], "scalis", slug, None))
+        fetch = FETCHERS.get(ats)
+        if not fetch or not slug:
+            continue
+        try:
+            jobs = fetch(slug)
+        except Exception as e:  # one broken feed shouldn't stop the run
+            errors.append(f"{name} ({ats}/{slug}): {e}")
+            continue
+        record(c, name, jobs, ats)
+
+    if web_targets:
+        by_id = {c["id"]: c for c in active}
+        try:
+            from websites import scrape_all
+            results = scrape_all(web_targets)
+        except Exception as e:
+            results = {cid: e for cid, *_ in web_targets}
+        for cid, kind, *_ in web_targets:
+            c = by_id[cid]
+            name = c["fields"].get("Company Name", "").strip()
+            res = results.get(cid)
+            if isinstance(res, Exception) or res is None:
+                errors.append(f"{name} (website): {res}")
+                continue
+            label = "Scalis" if kind == "scalis" else "website"
+            record(c, name, [j for j in res if j["source"] == ("scalis" if kind == "scalis" else "website")], label)
+
     active_ids = {c["id"] for c in active}
     closes = []
     for key, r in existing.items():
@@ -137,9 +167,10 @@ def main():
         if f.get("Manual") or f.get("Status") == "Closed" or key in seen:
             continue
         company = (f.get("Company") or [None])[0]
-        # Close if the company's feed loaded fine and the job is gone,
+        source = key.split(":", 1)[0]
+        # Close if that company's feed for this source loaded fine and the job is gone,
         # or if the company is no longer active.
-        if company in fetched_ok or company not in active_ids:
+        if (company, source) in fetched_ok or company not in active_ids:
             closes.append({"id": r["id"], "fields": {"Status": "Closed"}})
 
     write("POST", creates)
@@ -152,7 +183,7 @@ def main():
 
     if errors:
         print("\nFeeds that failed:\n  " + "\n  ".join(errors))
-        if len(errors) > len(fetched_ok):
+        if len(errors) > len({cid for cid, _ in fetched_ok}):
             sys.exit(1)  # most feeds failing likely means a real problem; fail the run so it's noticed
 
 

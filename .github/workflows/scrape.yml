@@ -21,6 +21,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install headless browser (for company websites)
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
       - name: Sync jobs to Airtable and export feed
         working-directory: scraper
         env:
