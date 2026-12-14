@@ -78,7 +78,7 @@ def main():
     if not TOKEN and not DRY_RUN:
         sys.exit("Set AIRTABLE_TOKEN (or pass --dry-run).")
 
-    companies = list_all(COMPANIES_TABLE, ["Company Name", "Status", "ATS", "ATS Slug"])
+    companies = list_all(COMPANIES_TABLE, ["Company Name", "Status", "ATS", "ATS Slug", "Website", "Industry"])
     active = [c for c in companies if c["fields"].get("Status") == "Active"]
 
     existing = {}
@@ -148,10 +148,56 @@ def main():
 
     print(f"\nNew: {len(creates)}  Updated: {len(updates)}  Closed: {len(closes)}"
           + ("  (dry run, nothing written)" if DRY_RUN else ""))
+    export(companies)
+
     if errors:
         print("\nFeeds that failed:\n  " + "\n  ".join(errors))
         if len(errors) > len(fetched_ok):
             sys.exit(1)  # most feeds failing likely means a real problem; fail the run so it's noticed
+
+
+def _domain(url):
+    url = (url or "").strip().lower()
+    for prefix in ("https://", "http://", "www."):
+        if url.startswith(prefix):
+            url = url[len(prefix):]
+    return url.split("/")[0]
+
+
+def export(companies):
+    """Write the public feed the jobs page reads: open, visible jobs at active companies."""
+    by_id = {c["id"]: c["fields"] for c in companies}
+    fields = ["Job Title", "Company", "Company Name", "Job URL", "Location", "Remote",
+              "Job Function", "Seniority", "Employment Type", "Salary Range",
+              "Date Posted", "First Seen", "Status", "Hidden"]
+    jobs = []
+    for r in list_all(JOBS_TABLE, fields):
+        f = r["fields"]
+        company = by_id.get((f.get("Company") or [None])[0], {})
+        if f.get("Status") != "Open" or f.get("Hidden") or company.get("Status") != "Active":
+            continue
+        if not f.get("Job Title") or not f.get("Job URL"):
+            continue
+        jobs.append({
+            "title": f["Job Title"],
+            "company": company.get("Company Name", f.get("Company Name", "")).strip(),
+            "domain": _domain(company.get("Website")),
+            "industry": company.get("Industry", ""),
+            "url": f["Job URL"],
+            "location": f.get("Location", ""),
+            "remote": f.get("Remote", ""),
+            "function": f.get("Job Function", "Other"),
+            "seniority": f.get("Seniority", ""),
+            "type": f.get("Employment Type", ""),
+            "salary": f.get("Salary Range", ""),
+            "posted": f.get("Date Posted") or f.get("First Seen") or "",
+        })
+    jobs.sort(key=lambda j: j["posted"], reverse=True)
+    out = os.path.join(os.path.dirname(__file__), "..", "docs", "jobs.json")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "w") as fh:
+        json.dump({"updated": TODAY, "count": len(jobs), "jobs": jobs}, fh, indent=1, ensure_ascii=False)
+    print(f"Exported {len(jobs)} jobs to docs/jobs.json")
 
 
 if __name__ == "__main__":

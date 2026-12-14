@@ -36,3 +36,26 @@ The next daily run picks it up.
 - **Locally:** `cd scraper && AIRTABLE_TOKEN=... python run.py` (add `--dry-run` to see what would change without writing).
 
 No third-party packages are needed; it uses only the Python standard library.
+
+## The public jobs page
+
+Each run also writes `docs/jobs.json` (open, non-hidden jobs at active companies) and commits it. `docs/index.html` is the jobs page that reads it, served by GitHub Pages at
+`https://shannon-art.github.io/portfolio-job-scraper/`.
+
+### Putting it on the Webflow site
+
+Create a `/jobs` page in Webflow, add an **Embed** element, and paste:
+
+```html
+<iframe id="matchstick-jobs" src="https://shannon-art.github.io/portfolio-job-scraper/?embed=1"
+  style="width:100%;border:0;min-height:900px;" title="Portfolio jobs" loading="lazy"></iframe>
+<script>
+  window.addEventListener("message", function (e) {
+    if (e.data && e.data.type === "matchstick-jobs-height") {
+      document.getElementById("matchstick-jobs").style.height = e.data.height + "px";
+    }
+  });
+</script>
+```
+
+`?embed=1` hides the page's own heading so your Webflow page can supply it. The frame grows to fit the list.
