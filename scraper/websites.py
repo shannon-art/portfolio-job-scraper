@@ -12,7 +12,7 @@ from sources import job
 
 GENERIC = re.compile(
     r"^(learn more|apply( now| here)?|view( job| role| details| position| full job description)?|read more|"
-    r"details|see (role|job|more)|open|more info|→|›|>)$", re.I)
+    r"details|see (role|job|more)|open|(view )?more info|→|›|>)$", re.I)
 EMOJI = re.compile(r"^[^\w(]+", re.UNICODE)
 
 
@@ -34,8 +34,19 @@ def links(page, url, pattern):
     except Exception:
         pass
     page.wait_for_timeout(2000)
-    anchors = page.eval_on_selector_all(
-        "a[href]", "els => els.map(a => ({href: a.href, text: a.innerText || a.textContent || ''}))")
+    # Read each link's text block by block (leaf elements), so a title and a
+    # location in separate elements don't run together.
+    anchors = page.eval_on_selector_all("a[href]", """els => els.map(a => {
+        const parts = [];
+        const walk = n => {
+            for (const c of n.childNodes) {
+                if (c.nodeType === 3) { const t = c.textContent.trim(); if (t) parts.push(t); }
+                else if (c.nodeType === 1 && getComputedStyle(c).display !== 'none') walk(c);
+            }
+        };
+        walk(a);
+        return {href: a.href, text: parts.join('\\n')};
+    })""")
     rx = re.compile(pattern, re.I)
     found = {}
     for a in anchors:
@@ -88,8 +99,14 @@ def scalis(page, slug):
         remote = "On-site" if remote == "Onsite" else remote
         salary = next((l.strip() for l in text.split("\n") if "$" in l), "")
         card.locator("h3 button").click()
-        page.wait_for_url(re.compile(r"/job/"), timeout=20000)
+        # The site changes the address without a full page load, so poll for it.
+        for _ in range(40):
+            if "/job/" in page.url:
+                break
+            page.wait_for_timeout(500)
         url = page.url
+        if "/job/" not in url:
+            raise RuntimeError(f"couldn't open job '{title}'")
         job_id = url.rstrip("/").split("/")[-1]
         out.append(job("scalis", slug, job_id, title, url, location, remote=remote, salary=salary))
     return out
