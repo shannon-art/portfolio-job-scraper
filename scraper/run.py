@@ -131,8 +131,6 @@ def main():
         page_url, pattern = f.get("Website Jobs URL"), (f.get("Website Link Pattern") or "").strip()
         if page_url and pattern:
             web_targets.append((c["id"], "links", page_url, pattern))
-        if ats == "Scalis" and slug:
-            web_targets.append((c["id"], "scalis", slug, None))
         fetch = FETCHERS.get(ats)
         if not fetch or not slug:
             continue

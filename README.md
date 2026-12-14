@@ -27,6 +27,9 @@ In Portfolio Companies, set **ATS** and **ATS Slug**. The slug is the part of th
 | Breezy | **localize**.breezy.hr | localize |
 | Workable | apply.workable.com/**acme** | acme |
 | Teamtailor | **careers.soona.co** | careers.soona.co |
+| Scalis | **intelligems**.scalis.ai | intelligems |
+
+**Companies without an ATS:** fill in **Website Jobs URL** (the page listing their jobs) and **Website Link Pattern** (text every job link contains, e.g. `/careers/`). The scraper opens that page in a headless browser and picks up each matching link. These break more easily than ATS feeds when a company redesigns its site.
 
 The next daily run picks it up.
 

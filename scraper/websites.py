@@ -78,40 +78,6 @@ def links(page, url, pattern):
     return out
 
 
-def scalis(page, slug):
-    """Scalis job boards render cards without links; open each card to learn its URL."""
-    board = f"https://{slug}.scalis.ai/jobs"
-    card_sel = "article[data-testid=board-job-card]"
-    page.goto(board, wait_until="domcontentloaded", timeout=60000)
-    page.wait_for_selector(card_sel, timeout=30000)
-    count = page.locator(card_sel).count()
-    out = []
-    for i in range(count):
-        if i:
-            page.goto(board, wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_selector(card_sel, timeout=30000)
-        card = page.locator(card_sel).nth(i)
-        title = card.locator("h3").inner_text().strip()
-        meta = card.locator("p").first.inner_text().strip()
-        location = meta.split("·", 1)[1].strip() if "·" in meta else ""
-        text = card.inner_text()
-        remote = next((w for w in ("Remote", "Hybrid", "On-site", "Onsite") if w in text), None)
-        remote = "On-site" if remote == "Onsite" else remote
-        salary = next((l.strip() for l in text.split("\n") if "$" in l), "")
-        card.locator("h3 button").click()
-        # The site changes the address without a full page load, so poll for it.
-        for _ in range(40):
-            if "/job/" in page.url:
-                break
-            page.wait_for_timeout(500)
-        url = page.url
-        if "/job/" not in url:
-            raise RuntimeError(f"couldn't open job '{title}'")
-        job_id = url.rstrip("/").split("/")[-1]
-        out.append(job("scalis", slug, job_id, title, url, location, remote=remote, salary=salary))
-    return out
-
-
 def scrape_all(targets):
     """targets: list of (company_record, kind, arg1, arg2). Returns {company_id: jobs or Exception}."""
     results = {}
@@ -126,7 +92,7 @@ def scrape_all(targets):
         for company_id, kind, a, b in targets:
             page = ctx.new_page()
             try:
-                jobs = links(page, a, b) if kind == "links" else scalis(page, a)
+                jobs = links(page, a, b)
                 results.setdefault(company_id, []).extend(jobs)
             except Exception as e:
                 results[company_id] = e

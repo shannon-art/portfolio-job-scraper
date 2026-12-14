@@ -168,6 +168,29 @@ def teamtailor(slug):
     return out
 
 
+def scalis(slug):
+    """Scalis boards embed their job data in the page; read title, URL, location and salary from it."""
+    import re
+    req = urllib.request.Request(f"https://{slug}.scalis.ai/jobs", headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raw = r.read().decode("utf-8", "replace").replace('\\"', '"')
+    out, seen = [], set()
+    for m in re.finditer(r'"title":"([^"]+)","trackingId":"[^"]*","url":"(https://[^"]+/job/([0-9a-f-]{36}))"', raw):
+        title, url, job_id = m.groups()
+        if job_id in seen:
+            continue
+        seen.add(job_id)
+        before = raw[max(0, m.start() - 1500):m.start()]
+        city = re.findall(r'"city":"([^"]*)"', before)
+        state = re.findall(r'"state":"([^"]*)"', before)
+        location = ", ".join(x for x in [city[-1] if city else "", state[-1] if state else ""] if x)
+        sal = re.findall(r'"min":(\d+),"max":(\d+),"currency":"([A-Z]+)"', before)
+        salary = f"{sal[-1][2]} {int(sal[-1][0]):,}–{int(sal[-1][1]):,}" if sal else ""
+        remote = _workplace(next(iter(re.findall(r'"(?:workplaceType|locationType|remoteType)":"([A-Z_]+)"', before)[-1:]), ""))
+        out.append(job("scalis", slug, job_id, title, url, location, remote=remote, salary=salary))
+    return out
+
+
 FETCHERS = {
     "Greenhouse": greenhouse,
     "Lever": lever,
@@ -177,4 +200,5 @@ FETCHERS = {
     "Breezy": breezy,
     "Workable": workable,
     "Teamtailor": teamtailor,
+    "Scalis": scalis,
 }
