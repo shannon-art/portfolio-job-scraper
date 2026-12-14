@@ -1,0 +1,21 @@
+name: Scrape portfolio jobs
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # daily, 5 AM Central (11:00 UTC)
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync jobs to Airtable
+        working-directory: scraper
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+        run: python run.py
