@@ -5,7 +5,7 @@ Pulls open jobs from every active Matchstick portfolio company once a day and sy
 ## How it works
 
 1. Reads **Portfolio Companies**. Each company with Status = Active and an **ATS** + **ATS Slug** filled in is scraped.
-2. Fetches that company's jobs from its ATS's public job feed (Greenhouse, Lever, Ashby, Rippling, Gem, Breezy, Workable).
+2. Fetches that company's jobs from its ATS's public job feed (Greenhouse, Lever, Ashby, Rippling, Gem, Breezy, Workable, Teamtailor).
 3. Adds new jobs, refreshes existing ones, and marks jobs that disappeared as **Closed**.
 
 Safety rules:
@@ -26,6 +26,7 @@ In Portfolio Companies, set **ATS** and **ATS Slug**. The slug is the part of th
 | Gem | jobs.gem.com/**silkline** | silkline |
 | Breezy | **localize**.breezy.hr | localize |
 | Workable | apply.workable.com/**acme** | acme |
+| Teamtailor | **careers.soona.co** | careers.soona.co |
 
 The next daily run picks it up.
 

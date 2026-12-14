@@ -5,6 +5,8 @@ same keys, so the rest of the scraper doesn't care where a job came from.
 """
 import json
 import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone
 
 UA = "portfolio-job-board/1.0"
@@ -143,6 +145,29 @@ def workable(slug):
     return out
 
 
+def teamtailor(slug):
+    """Teamtailor career sites publish an RSS feed. Slug is the careers domain, e.g. careers.soona.co."""
+    req = urllib.request.Request(f"https://{slug}/jobs.rss", headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        root = ET.fromstring(r.read())
+    out = []
+    for item in root.iter("item"):
+        def text(tag):
+            el = next((e for e in item if e.tag == tag or e.tag.endswith("}" + tag)), None)
+            return " ".join(t.strip() for t in el.itertext() if t.strip()) if el is not None else ""
+        link = text("link")
+        posted = None
+        try:
+            posted = parsedate_to_datetime(text("pubDate")).strftime("%Y-%m-%d")
+        except Exception:
+            pass
+        status = text("remoteStatus").lower()
+        remote = {"fully": "Remote", "hybrid": "Hybrid", "none": "On-site"}.get(status)
+        out.append(job("teamtailor", slug, text("guid") or link, text("title"), link,
+                       text("locations"), text("department"), remote=remote, posted=posted))
+    return out
+
+
 FETCHERS = {
     "Greenhouse": greenhouse,
     "Lever": lever,
@@ -151,4 +176,5 @@ FETCHERS = {
     "Gem": gem,
     "Breezy": breezy,
     "Workable": workable,
+    "Teamtailor": teamtailor,
 }
