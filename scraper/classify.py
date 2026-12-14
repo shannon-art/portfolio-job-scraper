@@ -2,16 +2,18 @@
 import re
 
 FUNCTIONS = [
-    ("Engineering", r"engineer|developer|devops|\bsre\b|architect|software|firmware|qa\b|android|ios\b|full[- ]?stack|back[- ]?end|front[- ]?end"),
-    ("Data", r"\bdata\b|analytics|analyst|machine learning|\bml\b|\bai\b scientist|scientist"),
-    ("Product", r"product manager|product owner|\bproduct\b"),
+    ("Engineering", r"engineer|developer|devops|\bsre\b|architect|software|firmware|qa\b|android|ios\b|full[- ]?stack|back[- ]?end|front[- ]?end|circuit|photonics|cmos|hardware|systems integration"),
+    ("Clinical", r"dietitian|clinician|doula|nurse|\brn\b|therapist|lactation|physician|medical|clinical|counselor|psychologist"),
+    ("Legal", r"counsel|paralegal|legal|attorney|compliance"),
+    ("Data", r"\bdata\b|analytics|analyst|machine learning|\bml\b|scientist|\brisk\b"),
     ("Design", r"design|\bux\b|\bui\b|creative|photographer|video editor|editor"),
-    ("Sales", r"sales|account executive|\bsdr\b|\bbdr\b|business development|partnerships"),
-    ("Marketing", r"marketing|growth|brand|content|social media|communications|\bseo\b|creator"),
+    ("Product", r"product manager|product owner|\bproduct\b"),
+    ("Sales", r"sales|account executive|account manager|\bsdr\b|\bbdr\b|business development|partnerships|enrollment"),
+    ("Marketing", r"marketing|growth|brand|content|social media|communications|\bseo\b|creator|writer"),
     ("Customer Success", r"customer|support|success|client|onboarding|implementation"),
-    ("Finance", r"finance|accountant|accounting|controller|\bcfo\b|fp&a|payroll|underwrit|originations"),
+    ("Finance", r"finance|accountant|accounting|accounts payable|controller|\bcfo\b|fp&a|payroll|underwrit|originations"),
     ("HR", r"talent|recruit|people|\bhr\b|human resources"),
-    ("Operations", r"operations|\bops\b|logistics|fleet|driver|supply|warehouse|coordinator|\bcoo\b|chief of staff|strategy"),
+    ("Operations", r"operations|\bops\b|logistics|fleet|driver|supply|warehouse|coordinator|\bcoo\b|chief of staff|strategy|strategist|program"),
 ]
 
 SENIORITY = [
