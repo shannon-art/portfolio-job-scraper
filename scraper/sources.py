@@ -191,6 +191,40 @@ def scalis(slug):
     return out
 
 
+def adp(slug):
+    """ADP Workforce Now career centers. Slug is one or more ADP 'cid' values, comma-separated."""
+    out, seen = [], set()
+    for cid in [c.strip() for c in slug.split(",") if c.strip()]:
+        skip, total = 0, None
+        while total is None or skip < total:
+            url = ("https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/"
+                   f"job-requisitions?cid={cid}&lang=en_US&$top=20&$skip={skip}")
+            data = get_json(url)
+            total = (data.get("meta") or {}).get("totalNumber", 0)
+            reqs = data.get("jobRequisitions") or []
+            if not reqs:
+                break
+            for r in reqs:
+                fields = {f["nameCode"]["codeValue"]: f.get("stringValue")
+                          for f in (r.get("customFieldGroup") or {}).get("stringFields", [])}
+                ext_id = fields.get("ExternalJobID") or r.get("itemID")
+                if ext_id in seen:
+                    continue
+                seen.add(ext_id)
+                locs = [(l.get("nameCode") or {}).get("shortName", "").strip()
+                        for l in r.get("requisitionLocations") or []]
+                location = "; ".join(l.removesuffix(", US") for l in locs if l)
+                link = ("https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html"
+                        f"?cid={cid}&ccId=19000101_000001&lang=en_US&jobId={ext_id}")
+                out.append(job("adp", cid[:8], ext_id, r.get("requisitionTitle"), link, location,
+                               employment_type=(r.get("workLevelCode") or {}).get("shortName", ""),
+                               remote=_workplace(location),
+                               salary=(fields.get("SalaryRange") or "").strip(),
+                               posted=_date(r.get("postDate"))))
+            skip += len(reqs)
+    return out
+
+
 FETCHERS = {
     "Greenhouse": greenhouse,
     "Lever": lever,
@@ -201,4 +235,5 @@ FETCHERS = {
     "Workable": workable,
     "Teamtailor": teamtailor,
     "Scalis": scalis,
+    "ADP": adp,
 }

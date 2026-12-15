@@ -5,7 +5,7 @@ Pulls open jobs from every active Matchstick portfolio company once a day and sy
 ## How it works
 
 1. Reads **Portfolio Companies**. Each company with Status = Active and an **ATS** + **ATS Slug** filled in is scraped.
-2. Fetches that company's jobs from its ATS's public job feed (Greenhouse, Lever, Ashby, Rippling, Gem, Breezy, Workable, Teamtailor).
+2. Fetches that company's jobs from its ATS's public job feed (Greenhouse, Lever, Ashby, Rippling, Gem, Breezy, Workable, Teamtailor, Scalis, ADP).
 3. Adds new jobs, refreshes existing ones, and marks jobs that disappeared as **Closed**.
 
 Safety rules:
@@ -28,6 +28,7 @@ In Portfolio Companies, set **ATS** and **ATS Slug**. The slug is the part of th
 | Workable | apply.workable.com/**acme** | acme |
 | Teamtailor | **careers.soona.co** | careers.soona.co |
 | Scalis | **intelligems**.scalis.ai | intelligems |
+| ADP | workforcenow.adp.com/...?cid=**9ed6bd94-...** | one or more cids, comma-separated |
 
 **Companies without an ATS:** fill in **Website Jobs URL** (the page listing their jobs) and **Website Link Pattern** (text every job link contains, e.g. `/careers/`). The scraper opens that page in a headless browser and picks up each matching link. These break more easily than ATS feeds when a company redesigns its site.
 
