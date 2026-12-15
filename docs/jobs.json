@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-14",
- "count": 99,
+ "updated": "2026-12-15",
+ "count": 120,
  "jobs": [
+  {
+   "title": "Director, Strategic Partnerships",
+   "company": "Spekit",
+   "domain": "spekit.co",
+   "industry": "Learning & Development",
+   "url": "https://jobs.ashbyhq.com/spekit/f3b169c8-be56-4309-ab20-9293dd573a25",
+   "location": "United States",
+   "remote": "Remote",
+   "function": "Sales",
+   "seniority": "Director",
+   "type": "FullTime",
+   "salary": "",
+   "posted": "2026-12-15"
+  },
   {
    "title": "Provider Partnerships Consultant (Contract)",
    "company": "Delfina",
@@ -87,17 +101,17 @@
    "posted": "2026-12-14"
   },
   {
-   "title": "Production Coordinator",
-   "company": "Improovy",
-   "domain": "improovy.com",
-   "industry": "MarTech",
-   "url": "https://www.improovy.com/careers/production-coordinator",
-   "location": "Hybrid – Remote/In-Market (Chicago, IL)",
-   "remote": "Remote",
-   "function": "Operations",
-   "seniority": "Mid",
-   "type": "",
-   "salary": "",
+   "title": "Station Supervisor",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=619453",
+   "location": "Boston, MA",
+   "remote": "",
+   "function": "Other",
+   "seniority": "Lead / Manager",
+   "type": "Full Time",
+   "salary": "Up to 24 (USD) Hourly",
    "posted": "2026-12-14"
   },
   {
@@ -339,20 +353,6 @@
    "posted": "2026-12-14"
   },
   {
-   "title": "Inbound Sales Representative (Chicago, IL)",
-   "company": "Improovy",
-   "domain": "improovy.com",
-   "industry": "MarTech",
-   "url": "https://www.improovy.com/careers/inbound-sales-representative-chicago-il",
-   "location": "Chicago, IL",
-   "remote": "",
-   "function": "Sales",
-   "seniority": "Mid",
-   "type": "",
-   "salary": "",
-   "posted": "2026-12-14"
-  },
-  {
    "title": "Account Executive",
    "company": "River",
    "domain": "helloriver.com",
@@ -395,6 +395,20 @@
    "posted": "2026-12-14"
   },
   {
+   "title": "Airport Customer Service Agent - Atlantic City",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=619331",
+   "location": "Egg Harbor Township, NJ",
+   "remote": "",
+   "function": "Customer Success",
+   "seniority": "Mid",
+   "type": "Part Time",
+   "salary": "Up to 18 (USD) Hourly",
+   "posted": "2026-12-10"
+  },
+  {
    "title": "Account Manager, Strategic Accounts",
    "company": "Branch",
    "domain": "branchapp.com",
@@ -406,6 +420,20 @@
    "seniority": "Lead / Manager",
    "type": "",
    "salary": "",
+   "posted": "2026-12-09"
+  },
+  {
+   "title": "Senior Manager – Fleet Asset Management",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=619286",
+   "location": "Fort Collins, CO; New York, NY; Allentown, PA; Fairless Hills, PA; New Castle, DE; Ewing Township, NJ",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Lead / Manager",
+   "type": "Full Time",
+   "salary": "90000.00 to 130000.00 (USD) Annually",
    "posted": "2026-12-09"
   },
   {
@@ -423,7 +451,21 @@
    "posted": "2026-12-09"
   },
   {
-   "title": "Forward Deployed Sales Engineer",
+   "title": "Customer Service Supervisor",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=619323",
+   "location": "Ewing Township, NJ",
+   "remote": "",
+   "function": "Customer Success",
+   "seniority": "Lead / Manager",
+   "type": "Full Time",
+   "salary": "21 to 22 (USD) Hourly",
+   "posted": "2026-12-09"
+  },
+  {
+   "title": "Forward Deployed Content Engineer",
    "company": "Spekit",
    "domain": "spekit.co",
    "industry": "Learning & Development",
@@ -563,6 +605,20 @@
    "posted": "2026-12-02"
   },
   {
+   "title": "Accountant (Junior)",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=619096",
+   "location": "Fort Collins, CO",
+   "remote": "",
+   "function": "Finance",
+   "seniority": "Entry",
+   "type": "Full Time",
+   "salary": "50000.00 to 63000.00 (USD) Annually",
+   "posted": "2026-12-02"
+  },
+  {
    "title": "Director of CMOS Technology",
    "company": "Great Sky",
    "domain": "greatsky.ai",
@@ -603,6 +659,34 @@
    "type": "FullTime",
    "salary": "$220K – $270K • Offers Equity",
    "posted": "2026-12-01"
+  },
+  {
+   "title": "Motorcoach Fleet Manager",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=618832",
+   "location": "Egg Harbor Township, NJ; Fairless Hills, PA; Ewing Township, NJ",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Lead / Manager",
+   "type": "Full Time",
+   "salary": "90000.00 to 120000.00 (USD) Annually",
+   "posted": "2026-11-26"
+  },
+  {
+   "title": "Software Engineer, Connected Fleet & Operations",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=618840",
+   "location": "REMOTE; New York, NY; Boston, MA",
+   "remote": "Remote",
+   "function": "Engineering",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 120000.00 (USD) Annually",
+   "posted": "2026-11-26"
   },
   {
    "title": "Director of Product, Shopper",
@@ -731,6 +815,62 @@
    "posted": "2026-11-04"
   },
   {
+   "title": "Airport Customer Service Representative",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=618011",
+   "location": "Santa Rosa, CA",
+   "remote": "",
+   "function": "Customer Success",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 20 (USD) Hourly",
+   "posted": "2026-11-04"
+  },
+  {
+   "title": "CDL Driver - ABE",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=618009",
+   "location": "Allentown, PA",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 30 (USD) Hourly",
+   "posted": "2026-11-04"
+  },
+  {
+   "title": "CDL Driver - AVP",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=617934",
+   "location": "avoca, PA",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 30 (USD) Hourly",
+   "posted": "2026-11-03"
+  },
+  {
+   "title": "Full Time Motorcoach Driver - Atlantic City, NJ",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=617933",
+   "location": "Egg Harbor Township, NJ",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 30 (USD) Hourly",
+   "posted": "2026-11-03"
+  },
+  {
    "title": "Studio Photographer (Part Time)",
    "company": "soona",
    "domain": "soona.co",
@@ -757,6 +897,20 @@
    "type": "FullTime",
    "salary": "$160K – $200K • Offers Equity",
    "posted": "2026-11-02"
+  },
+  {
+   "title": "Shuttle Driver - Fort Collins (Non-CDL) - $500 Sign-On Bonus",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=617753",
+   "location": "Colorado Depot, Fort Collins, CO",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 25 (USD) Hourly",
+   "posted": "2026-10-29"
   },
   {
    "title": "Practice Growth Specialist",
@@ -927,6 +1081,62 @@
    "posted": "2026-09-25"
   },
   {
+   "title": "Ground Handling Agent - BOS",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=616371",
+   "location": "Boston, MA",
+   "remote": "",
+   "function": "Other",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 23 (USD) Hourly",
+   "posted": "2026-09-23"
+  },
+  {
+   "title": "Airport Customer Service Representative - ILG",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=616329",
+   "location": "New Castle, DE",
+   "remote": "",
+   "function": "Customer Success",
+   "seniority": "Mid",
+   "type": "Part Time",
+   "salary": "Up to 19 (USD) Hourly",
+   "posted": "2026-09-23"
+  },
+  {
+   "title": "Class B CDL Bus Driver - Fort Collins",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=616294",
+   "location": "Colorado Depot, Fort Collins, CO",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 30 (USD) Hourly",
+   "posted": "2026-09-21"
+  },
+  {
+   "title": "Motorcoach Fleet Manager",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=616216",
+   "location": "Fort Collins, CO; New York, NY; San Francisco, CA; Santa Rosa, CA; Framingham, MA; avoca, PA; Allentown, PA; Boston, MA; South Bend, IN; REMOTE",
+   "remote": "Remote",
+   "function": "Operations",
+   "seniority": "Lead / Manager",
+   "type": "Full Time",
+   "salary": "90000.00 to 120000.00 (USD) Annually",
+   "posted": "2026-09-19"
+  },
+  {
    "title": "Sales Director, Enterprise Grocery Retail, Midwest",
    "company": "Flashfood",
    "domain": "flashfood.com",
@@ -997,6 +1207,20 @@
    "posted": "2026-09-04"
   },
   {
+   "title": "Class B CDL Bus Driver - Framingham - 2K Sign-On Bonus",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=615463",
+   "location": "Framingham, MA",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 37 (USD) Hourly",
+   "posted": "2026-09-02"
+  },
+  {
    "title": "UGC Video Editor (Part-time Contractor)",
    "company": "soona",
    "domain": "soona.co",
@@ -1009,6 +1233,34 @@
    "type": "",
    "salary": "",
    "posted": "2026-09-01"
+  },
+  {
+   "title": "Airport Customer Service Agent - $1,000 Sign-On Bonus",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=614353",
+   "location": "Framingham, MA",
+   "remote": "",
+   "function": "Customer Success",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 21 (USD) Hourly",
+   "posted": "2026-08-05"
+  },
+  {
+   "title": "Ground Handling Agent - SFO",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=614133",
+   "location": "San Francisco, CA",
+   "remote": "",
+   "function": "Other",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 22.54 (USD) Hourly",
+   "posted": "2026-07-31"
   },
   {
    "title": "Mental Health/Behavior Health Clinician (Contract, NM-based)",
@@ -1025,6 +1277,34 @@
    "posted": "2026-07-24"
   },
   {
+   "title": "CDL Bus Driver - Santa Rosa",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=613719",
+   "location": "Santa Rosa, CA",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 35 (USD) Hourly",
+   "posted": "2026-07-24"
+  },
+  {
+   "title": "Airport Customer Service Agent - Trenton",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=613195",
+   "location": "Ewing Township, NJ",
+   "remote": "",
+   "function": "Customer Success",
+   "seniority": "Mid",
+   "type": "",
+   "salary": "Up to 19 (USD) Hourly",
+   "posted": "2026-07-21"
+  },
+  {
    "title": "Registered Dietitian and Lactation Consultant (Full Time)",
    "company": "Delfina",
    "domain": "delfina.com",
@@ -1037,6 +1317,20 @@
    "type": "",
    "salary": "",
    "posted": "2026-07-14"
+  },
+  {
+   "title": "Operations Coordinator",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=613102",
+   "location": "Fort Collins, CO",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 30 (USD) Hourly",
+   "posted": "2026-07-09"
   },
   {
    "title": "Delfina Doula (Part Time - California)",
