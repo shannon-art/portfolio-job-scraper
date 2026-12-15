@@ -62,4 +62,4 @@ Create a `/jobs` page in Webflow, add an **Embed** element, and paste:
 </script>
 ```
 
-`?embed=1` hides the page's own heading so your Webflow page can supply it. The frame grows to fit the list.
+`?embed=1` gives the page a transparent background so it blends into your Webflow page. The frame grows to fit the list.
