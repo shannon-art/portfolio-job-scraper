@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "count": 119,
+ "updated": "2026-12-17",
+ "count": 118,
  "jobs": [
   {
    "title": "Partnerships Manager",
@@ -14,6 +14,20 @@
    "seniority": "Lead / Manager",
    "type": "",
    "salary": "",
+   "posted": "2026-12-16"
+  },
+  {
+   "title": "Strategy & Operations Manager / Sr Manager",
+   "company": "Jawa",
+   "domain": "jawa.gg",
+   "industry": "Gaming",
+   "url": "https://builtin.com/job/strategy-operations-manager-sr-manager/11483403",
+   "location": "Boulder / Denver, CO",
+   "remote": "Hybrid",
+   "function": "Operations",
+   "seniority": "Lead / Manager",
+   "type": "Full Time",
+   "salary": "$100K–$150K",
    "posted": "2026-12-16"
   },
   {
@@ -801,20 +815,6 @@
    "posted": "2026-11-04"
   },
   {
-   "title": "Airport Customer Service Representative",
-   "company": "Landline",
-   "domain": "landline.com",
-   "industry": "Transportation",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=618011",
-   "location": "Santa Rosa, CA",
-   "remote": "",
-   "function": "Customer Success",
-   "seniority": "Mid",
-   "type": "Full Time",
-   "salary": "Up to 20 (USD) Hourly",
-   "posted": "2026-11-04"
-  },
-  {
    "title": "CDL Driver - ABE",
    "company": "Landline",
    "domain": "landline.com",
@@ -883,20 +883,6 @@
    "type": "FullTime",
    "salary": "$160K – $200K • Offers Equity",
    "posted": "2026-11-02"
-  },
-  {
-   "title": "Shuttle Driver - Fort Collins (Non-CDL) - $500 Sign-On Bonus",
-   "company": "Landline",
-   "domain": "landline.com",
-   "industry": "Transportation",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=617753",
-   "location": "Colorado Depot, Fort Collins, CO",
-   "remote": "",
-   "function": "Operations",
-   "seniority": "Mid",
-   "type": "Full Time",
-   "salary": "Up to 25 (USD) Hourly",
-   "posted": "2026-10-29"
   },
   {
    "title": "Practice Growth Specialist",
