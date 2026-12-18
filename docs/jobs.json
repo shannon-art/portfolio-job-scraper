@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-17",
- "count": 117,
+ "updated": "2026-12-18",
+ "count": 118,
  "jobs": [
+  {
+   "title": "IT Engineer (Corporate Engineer)",
+   "company": "Tilt",
+   "domain": "hellotilt.com",
+   "industry": "HR Tech",
+   "url": "https://hellotilt.rippling-ats.com/job/1084523/it-engineer-corporate-engineer",
+   "location": "",
+   "remote": "",
+   "function": "Engineering",
+   "seniority": "Mid",
+   "type": "",
+   "salary": "",
+   "posted": "2026-12-18"
+  },
   {
    "title": "Partnerships Manager",
    "company": "Tilt",
@@ -717,6 +731,20 @@
    "posted": "2026-11-17"
   },
   {
+   "title": "Compliance Analyst",
+   "company": "Branch",
+   "domain": "branchapp.com",
+   "industry": "FinTech",
+   "url": "https://job-boards.greenhouse.io/branch/jobs/8207561003",
+   "location": "Remote, US",
+   "remote": "Remote",
+   "function": "Legal",
+   "seniority": "Mid",
+   "type": "",
+   "salary": "",
+   "posted": "2026-11-17"
+  },
+  {
    "title": "Risk Controls Manager",
    "company": "Branch",
    "domain": "branchapp.com",
@@ -743,20 +771,6 @@
    "type": "",
    "salary": "",
    "posted": "2026-11-17"
-  },
-  {
-   "title": "Director of Risk & Recovery Enablement",
-   "company": "Branch",
-   "domain": "branchapp.com",
-   "industry": "FinTech",
-   "url": "https://job-boards.greenhouse.io/branch/jobs/8205839003",
-   "location": "Remote, US",
-   "remote": "Remote",
-   "function": "Data",
-   "seniority": "Director",
-   "type": "",
-   "salary": "",
-   "posted": "2026-11-16"
   },
   {
    "title": "Technical Program Lead, Foundry Partnerships",
