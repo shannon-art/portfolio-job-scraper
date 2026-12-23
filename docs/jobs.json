@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-22",
- "count": 122,
+ "updated": "2026-12-23",
+ "count": 120,
  "jobs": [
-  {
-   "title": "Machine Learning Engineer",
-   "company": "Great Sky",
-   "domain": "greatsky.ai",
-   "industry": "Hardware",
-   "url": "https://jobs.ashbyhq.com/greatsky/62063641-2416-4fc7-9c02-1dfa14e57a9e",
-   "location": "Boulder",
-   "remote": "On-site",
-   "function": "Engineering",
-   "seniority": "Mid",
-   "type": "FullTime",
-   "salary": "$175K – $290K • Offers Equity • Relocation available",
-   "posted": "2026-12-22"
-  },
   {
    "title": "Manager, Customer Success & Retention",
    "company": "Localize",
@@ -591,20 +577,6 @@
    "posted": "2026-12-07"
   },
   {
-   "title": "Account Manager",
-   "company": "Branch",
-   "domain": "branchapp.com",
-   "industry": "FinTech",
-   "url": "https://job-boards.greenhouse.io/branch/jobs/8227814003",
-   "location": "Remote, US",
-   "remote": "Remote",
-   "function": "Sales",
-   "seniority": "Lead / Manager",
-   "type": "",
-   "salary": "",
-   "posted": "2026-12-07"
-  },
-  {
    "title": "Senior Full Stack Product Engineer",
    "company": "Localize",
    "domain": "localize.com",
@@ -687,20 +659,6 @@
    "type": "FullTime",
    "salary": "$220K – $270K • Offers Equity",
    "posted": "2026-12-02"
-  },
-  {
-   "title": "Technical Writer",
-   "company": "Branch",
-   "domain": "branchapp.com",
-   "industry": "FinTech",
-   "url": "https://job-boards.greenhouse.io/branch/jobs/8220887003",
-   "location": "Remote, US",
-   "remote": "Remote",
-   "function": "Marketing",
-   "seniority": "Mid",
-   "type": "",
-   "salary": "",
-   "posted": "2026-12-01"
   },
   {
    "title": "Director of Systems Integration",
@@ -939,6 +897,20 @@
    "type": "FullTime",
    "salary": "$160K – $200K • Offers Equity",
    "posted": "2026-11-02"
+  },
+  {
+   "title": "Shuttle Driver - Fort Collins (Non-CDL)",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=617753",
+   "location": "Colorado Depot, Fort Collins, CO",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 25 (USD) Hourly",
+   "posted": "2026-10-29"
   },
   {
    "title": "Practice Growth Specialist",
