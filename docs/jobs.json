@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "count": 120,
  "jobs": [
+  {
+   "title": "Diesel Mechanic",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=619751",
+   "location": "Fort Collins, CO",
+   "remote": "",
+   "function": "Other",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "35 to 40 (USD) Hourly",
+   "posted": "2026-12-24"
+  },
   {
    "title": "Manager, Customer Success & Retention",
    "company": "Localize",
@@ -14,7 +28,7 @@
    "seniority": "Lead / Manager",
    "type": "Full-Time",
    "salary": "",
-   "posted": "2026-12-22"
+   "posted": "2026-12-24"
   },
   {
    "title": "Photonics Design Engineer",
@@ -348,20 +362,6 @@
    "remote": "",
    "function": "Sales",
    "seniority": "Mid",
-   "type": "",
-   "salary": "",
-   "posted": "2026-12-14"
-  },
-  {
-   "title": "Partner Channel Manager",
-   "company": "Tilt",
-   "domain": "hellotilt.com",
-   "industry": "HR Tech",
-   "url": "https://hellotilt.rippling-ats.com/job/1079943/partner-channel-manager",
-   "location": "",
-   "remote": "",
-   "function": "Other",
-   "seniority": "Lead / Manager",
    "type": "",
    "salary": "",
    "posted": "2026-12-14"
