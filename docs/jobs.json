@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29",
- "count": 120,
+ "updated": "2026-12-30",
+ "count": 119,
  "jobs": [
+  {
+   "title": "Machine Learning Engineer",
+   "company": "Great Sky",
+   "domain": "greatsky.ai",
+   "industry": "Hardware",
+   "url": "https://jobs.ashbyhq.com/greatsky/62063641-2416-4fc7-9c02-1dfa14e57a9e",
+   "location": "Boulder",
+   "remote": "On-site",
+   "function": "Engineering",
+   "seniority": "Mid",
+   "type": "FullTime",
+   "salary": "$175K – $290K • Offers Equity • Relocation available",
+   "posted": "2026-12-29"
+  },
   {
    "title": "CDL Bus Driver - Fairless Hills",
    "company": "Landline",
@@ -799,20 +813,6 @@
    "type": "FullTime",
    "salary": "$150K – $190K • Offers Equity",
    "posted": "2026-11-11"
-  },
-  {
-   "title": "Intern (Summer '27)",
-   "company": "Silkline",
-   "domain": "silkline.ai",
-   "industry": "Supply Chain",
-   "url": "https://jobs.gem.com/silkline/am9icG9zdDo1Sg1l4JPJBoD3Sx-ZJ47s",
-   "location": "Seattle, United States",
-   "remote": "On-site",
-   "function": "Engineering",
-   "seniority": "Intern",
-   "type": "full_time",
-   "salary": "",
-   "posted": "2026-11-04"
   },
   {
    "title": "YouTube Creator Wanted: SaaS AI Tool Campaign",
@@ -1667,20 +1667,6 @@
    "type": "Full Time",
    "salary": "",
    "posted": "2024-02-13"
-  },
-  {
-   "title": "Launch Manager",
-   "company": "Fulcrum",
-   "domain": "fulcrumpro.com",
-   "industry": "Supply Chain",
-   "url": "https://jobs.lever.co/fulcrumpro/58ec0fa0-7a57-4916-bb04-27ff041cb4c2",
-   "location": "Remote",
-   "remote": "Remote",
-   "function": "Other",
-   "seniority": "Lead / Manager",
-   "type": "Full Time",
-   "salary": "USD 85,000–135,000",
-   "posted": "2020-08-04"
   }
  ]
 }
