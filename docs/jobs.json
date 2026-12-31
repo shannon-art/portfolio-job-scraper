@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30",
- "count": 119,
+ "updated": "2026-12-31",
+ "count": 117,
  "jobs": [
   {
    "title": "Machine Learning Engineer",
@@ -759,39 +759,11 @@
    "posted": "2026-11-17"
   },
   {
-   "title": "Compliance Analyst",
-   "company": "Branch",
-   "domain": "branchapp.com",
-   "industry": "FinTech",
-   "url": "https://job-boards.greenhouse.io/branch/jobs/8207561003",
-   "location": "Remote, US",
-   "remote": "Remote",
-   "function": "Legal",
-   "seniority": "Mid",
-   "type": "",
-   "salary": "",
-   "posted": "2026-11-17"
-  },
-  {
    "title": "Risk Controls Manager",
    "company": "Branch",
    "domain": "branchapp.com",
    "industry": "FinTech",
    "url": "https://job-boards.greenhouse.io/branch/jobs/8207594003",
-   "location": "Remote, US",
-   "remote": "Remote",
-   "function": "Data",
-   "seniority": "Lead / Manager",
-   "type": "",
-   "salary": "",
-   "posted": "2026-11-17"
-  },
-  {
-   "title": "Risk and Recovery Contact Operations Manager",
-   "company": "Branch",
-   "domain": "branchapp.com",
-   "industry": "FinTech",
-   "url": "https://job-boards.greenhouse.io/branch/jobs/8207574003",
    "location": "Remote, US",
    "remote": "Remote",
    "function": "Data",
