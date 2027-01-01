@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "count": 117,
  "jobs": [
+  {
+   "title": "CDL Bus Driver - Trenton",
+   "company": "Landline",
+   "domain": "landline.com",
+   "industry": "Transportation",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=618300",
+   "location": "Ewing Township, NJ",
+   "remote": "",
+   "function": "Operations",
+   "seniority": "Mid",
+   "type": "Full Time",
+   "salary": "Up to 30 (USD) Hourly",
+   "posted": "2027-01-01"
+  },
   {
    "title": "Machine Learning Engineer",
    "company": "Great Sky",
@@ -798,20 +812,6 @@
    "seniority": "Mid",
    "type": "",
    "salary": "",
-   "posted": "2026-11-04"
-  },
-  {
-   "title": "CDL Driver - ABE",
-   "company": "Landline",
-   "domain": "landline.com",
-   "industry": "Transportation",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&ccId=19000101_000001&lang=en_US&jobId=618009",
-   "location": "Allentown, PA",
-   "remote": "",
-   "function": "Operations",
-   "seniority": "Mid",
-   "type": "Full Time",
-   "salary": "Up to 30 (USD) Hourly",
    "posted": "2026-11-04"
   },
   {
